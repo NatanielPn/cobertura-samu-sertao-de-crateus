@@ -1,0 +1,36 @@
+bases usadas 26 | excluidas por ficarem fora do recorte: 13 | dentro dos 11 municipios: 6
+                                 cenario  T_min recorte     pop  coberta      frac  escala                   base_set
+0   todas as bases do recorte | vel x1.0     15  Região  292369   111182  0.380280     1.0  todas as bases do recorte
+12  todas as bases do recorte | vel x1.0     15  Urbana  174549    93942  0.538198     1.0  todas as bases do recorte
+13  todas as bases do recorte | vel x1.0     15   Rural  117820    17240  0.146325     1.0  todas as bases do recorte
+14  todas as bases do recorte | vel x1.0     30  Região  292369   189983  0.649806     1.0  todas as bases do recorte
+26  todas as bases do recorte | vel x1.0     30  Urbana  174549   135106  0.774029     1.0  todas as bases do recorte
+27  todas as bases do recorte | vel x1.0     30   Rural  117820    54877  0.465770     1.0  todas as bases do recorte
+28  todas as bases do recorte | vel x1.0     45  Região  292369   258111  0.882826     1.0  todas as bases do recorte
+40  todas as bases do recorte | vel x1.0     45  Urbana  174549   171175  0.980670     1.0  todas as bases do recorte
+41  todas as bases do recorte | vel x1.0     45   Rural  117820    86936  0.737871     1.0  todas as bases do recorte
+candidatos 440
+ cand 0 0s
+ cand 100 4s
+ cand 200 7s
+ cand 300 10s
+ cand 400 13s
+T 15 guloso k=2 -> 42392  exato k=2 -> 42392.0
+T 30 guloso k=2 -> 39617  exato k=2 -> 39617.0
+T 45 guloso k=2 -> 16636  exato k=2 -> 16636.0
+    T_min         k         municipio       lat        lon  ganho_pop  cobertura_final  cobertura_atual
+0      15         1       Nova Russas -4.705388 -40.555861    28274.0         0.476986         0.380280
+1      15         2        Ipaporanga -4.823838 -40.805058    14118.0         0.525275         0.380280
+2      15         3  Monsenhor Tabosa -4.797745 -40.064160    11447.0         0.564427         0.380280
+3      15  exato_k1                    0.000000   0.000000    28274.0         0.476986         0.380280
+4      15  exato_k2                    0.000000   0.000000    42392.0         0.525275         0.380280
+5      30         1          Ararendá -4.752452 -40.809526    23795.0         0.731192         0.649806
+6      30         2  Monsenhor Tabosa -4.803739 -40.065283    15822.0         0.785309         0.649806
+7      30         3   Quiterianópolis -5.850267 -40.703647    14515.0         0.834955         0.649806
+8      30  exato_k1                    0.000000   0.000000    23795.0         0.731192         0.649806
+9      30  exato_k2                    0.000000   0.000000    39617.0         0.785309         0.649806
+10     45         1   Quiterianópolis -5.850267 -40.703647     9267.0         0.914522         0.882826
+11     45         2          Ararendá -4.754169 -40.831057     7369.0         0.939727         0.882826
+12     45         3  Monsenhor Tabosa -4.991786 -39.980147     4635.0         0.955580         0.882826
+13     45  exato_k1                    0.000000   0.000000     9267.0         0.914522         0.882826
+14     45  exato_k2                    0.000000   0.000000    16636.0         0.939727         0.882826

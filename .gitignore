@@ -1,0 +1,10 @@
+# dados brutos e intermediários grandes (baixar conforme dados_brutos/LEIAME.md)
+dados_brutos/*
+!dados_brutos/LEIAME.md
+dados_tratados/
+*.pbf
+*.gpkg
+*.gpkg.gz
+__pycache__/
+*.pyc
+~$*

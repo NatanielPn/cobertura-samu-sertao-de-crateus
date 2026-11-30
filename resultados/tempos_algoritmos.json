@@ -1,0 +1,18 @@
+{
+ "t_leitura_grafo_s": 1.8970219759999907,
+ "t_matriz_esparsa_s": 0.05516867900001898,
+ "V": 1238600,
+ "E": 1278049,
+ "bases": 26,
+ "setores": 1079,
+ "t_dijkstra_multifonte_s": 0.2076192659999947,
+ "t_dijkstra_uma_por_base_s": 5.966014478000005,
+ "multifonte_igual_separado": true,
+ "candidatos": 440,
+ "t_dijkstra_40cand_limit_45_s": 1.5552511220000156,
+ "t_dijkstra_40cand_limit_90_s": 2.6934187020000024,
+ "t_dijkstra_40cand_limit_inf_s": 8.815270413999997,
+ "t_dijkstra_por_candidato_limit45_ms": 38.88127805000039,
+ "t_matriz_candidatos_estimado_s": 17.10776234200017,
+ "razao_minima_guloso_exato": 0.9691246067957038
+}

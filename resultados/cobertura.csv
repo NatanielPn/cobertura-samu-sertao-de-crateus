@@ -1,0 +1,253 @@
+cenario,T_min,recorte,pop,coberta,frac,escala,base_set
+todas as bases do recorte | vel x0.8,15,Região,292369,105006,0.35915572444411004,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,15,Ararendá,11096,0,0.0,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,15,Crateús,76390,52237,0.6838198717109569,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,15,Independência,24024,10834,0.450965700965701,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,15,Ipaporanga,11575,0,0.0,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,15,Ipueiras,36798,16415,0.4460840263057775,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,15,Monsenhor Tabosa,17149,0,0.0,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,15,Nova Russas,30699,0,0.0,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,15,Novo Oriente,27545,15727,0.570956616445816,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,15,Poranga,12065,0,0.0,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,15,Quiterianópolis,20213,0,0.0,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,15,Tamboril,24815,9793,0.3946403385049365,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,15,Urbana,174549,92433,0.5295533059484729,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,15,Rural,117820,12573,0.10671363096248515,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,30,Região,292369,138180,0.47262192640122586,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,30,Ararendá,11096,0,0.0,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,30,Crateús,76390,58985,0.772156041366671,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,30,Independência,24024,12905,0.5371711621711621,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,30,Ipaporanga,11575,0,0.0,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,30,Ipueiras,36798,28043,0.762079460840263,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,30,Monsenhor Tabosa,17149,0,0.0,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,30,Nova Russas,30699,443,0.01443043747353334,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,30,Novo Oriente,27545,23467,0.8519513523325467,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,30,Poranga,12065,0,0.0,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,30,Quiterianópolis,20213,414,0.020481868104685105,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,30,Tamboril,24815,13923,0.5610719322990126,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,30,Urbana,174549,102376,0.5865172530349644,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,30,Rural,117820,35804,0.30388728569003565,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,45,Região,292369,216064,0.7390113178893796,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,45,Ararendá,11096,9339,0.8416546503244412,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,45,Crateús,76390,70785,0.9266265217960467,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,45,Independência,24024,15326,0.6379453879453879,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,45,Ipaporanga,11575,5840,0.504535637149028,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,45,Ipueiras,36798,34748,0.9442904505679657,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,45,Monsenhor Tabosa,17149,1258,0.0733570470581375,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,45,Nova Russas,30699,27233,0.8870972995863058,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,45,Novo Oriente,27545,27170,0.9863859139589762,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,45,Poranga,12065,0,0.0,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,45,Quiterianópolis,20213,3450,0.1706822342057092,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,45,Tamboril,24815,20915,0.842836993753778,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,45,Urbana,174549,144988,0.8306435442196747,0.8,todas as bases do recorte
+todas as bases do recorte | vel x0.8,45,Rural,117820,71076,0.6032592089628247,0.8,todas as bases do recorte
+só bases dos 11 municípios | vel x0.8,15,Região,292369,105006,0.35915572444411004,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,15,Ararendá,11096,0,0.0,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,15,Crateús,76390,52237,0.6838198717109569,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,15,Independência,24024,10834,0.450965700965701,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,15,Ipaporanga,11575,0,0.0,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,15,Ipueiras,36798,16415,0.4460840263057775,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,15,Monsenhor Tabosa,17149,0,0.0,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,15,Nova Russas,30699,0,0.0,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,15,Novo Oriente,27545,15727,0.570956616445816,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,15,Poranga,12065,0,0.0,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,15,Quiterianópolis,20213,0,0.0,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,15,Tamboril,24815,9793,0.3946403385049365,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,15,Urbana,174549,92433,0.5295533059484729,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,15,Rural,117820,12573,0.10671363096248515,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,30,Região,292369,134536,0.460158224709186,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,30,Ararendá,11096,0,0.0,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,30,Crateús,76390,58985,0.772156041366671,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,30,Independência,24024,12905,0.5371711621711621,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,30,Ipaporanga,11575,0,0.0,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,30,Ipueiras,36798,24399,0.6630523398010761,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,30,Monsenhor Tabosa,17149,0,0.0,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,30,Nova Russas,30699,443,0.01443043747353334,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,30,Novo Oriente,27545,23467,0.8519513523325467,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,30,Poranga,12065,0,0.0,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,30,Quiterianópolis,20213,414,0.020481868104685105,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,30,Tamboril,24815,13923,0.5610719322990126,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,30,Urbana,174549,100767,0.5772992111097743,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,30,Rural,117820,33769,0.28661517569173317,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,45,Região,292369,211450,0.7232298909939152,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,45,Ararendá,11096,9339,0.8416546503244412,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,45,Crateús,76390,70785,0.9266265217960467,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,45,Independência,24024,15326,0.6379453879453879,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,45,Ipaporanga,11575,5840,0.504535637149028,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,45,Ipueiras,36798,31508,0.8562421870753846,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,45,Monsenhor Tabosa,17149,105,0.006122805994518631,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,45,Nova Russas,30699,27012,0.8798983680250171,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,45,Novo Oriente,27545,27170,0.9863859139589762,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,45,Poranga,12065,0,0.0,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,45,Quiterianópolis,20213,3450,0.1706822342057092,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,45,Tamboril,24815,20915,0.842836993753778,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,45,Urbana,174549,143271,0.8208067648625887,0.8,só bases dos 11 municípios
+só bases dos 11 municípios | vel x0.8,45,Rural,117820,68179,0.5786708538448481,0.8,só bases dos 11 municípios
+todas as bases do recorte | vel x1.0,15,Região,292369,111182,0.38027971501766605,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,15,Ararendá,11096,0,0.0,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,15,Crateús,76390,53016,0.6940175415630319,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,15,Independência,24024,11608,0.4831834831834832,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,15,Ipaporanga,11575,0,0.0,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,15,Ipueiras,36798,20117,0.5466873199630414,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,15,Monsenhor Tabosa,17149,0,0.0,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,15,Nova Russas,30699,0,0.0,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,15,Novo Oriente,27545,16375,0.5944817571247051,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,15,Poranga,12065,0,0.0,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,15,Quiterianópolis,20213,0,0.0,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,15,Tamboril,24815,10066,0.4056417489421721,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,15,Urbana,174549,93942,0.5381984428441298,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,15,Rural,117820,17240,0.1463249023934816,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,30,Região,292369,189983,0.6498055539403972,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,30,Ararendá,11096,5338,0.48107426099495315,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,30,Crateús,76390,65588,0.858594056813719,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,30,Independência,24024,14029,0.5839577089577089,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,30,Ipaporanga,11575,0,0.0,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,30,Ipueiras,36798,33454,0.9091254959508669,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,30,Monsenhor Tabosa,17149,696,0.040585456877952064,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,30,Nova Russas,30699,23453,0.7639662529724095,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,30,Novo Oriente,27545,26118,0.9481938645852241,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,30,Poranga,12065,0,0.0,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,30,Quiterianópolis,20213,2459,0.12165438084401128,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,30,Tamboril,24815,18848,0.7595406004432803,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,30,Urbana,174549,135106,0.7740290692011985,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,30,Rural,117820,54877,0.4657698183670005,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,45,Região,292369,258111,0.8828261546196758,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,45,Ararendá,11096,10161,0.9157354001441961,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,45,Crateús,76390,74146,0.9706244272810577,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,45,Independência,24024,17944,0.7469197469197469,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,45,Ipaporanga,11575,9132,0.7889416846652267,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,45,Ipueiras,36798,35568,0.9665742703407794,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,45,Monsenhor Tabosa,17149,12256,0.7146772406554318,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,45,Nova Russas,30699,30502,0.9935828528616567,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,45,Novo Oriente,27545,27170,0.9863859139589762,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,45,Poranga,12065,7146,0.5922917530045586,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,45,Quiterianópolis,20213,11849,0.5862068965517241,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,45,Tamboril,24815,22237,0.8961112230505742,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,45,Urbana,174549,171175,0.980670184303548,1.0,todas as bases do recorte
+todas as bases do recorte | vel x1.0,45,Rural,117820,86936,0.7378713291461552,1.0,todas as bases do recorte
+só bases dos 11 municípios | vel x1.0,15,Região,292369,110021,0.3763087057793405,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,15,Ararendá,11096,0,0.0,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,15,Crateús,76390,53016,0.6940175415630319,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,15,Independência,24024,11608,0.4831834831834832,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,15,Ipaporanga,11575,0,0.0,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,15,Ipueiras,36798,18956,0.5151366922115332,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,15,Monsenhor Tabosa,17149,0,0.0,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,15,Nova Russas,30699,0,0.0,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,15,Novo Oriente,27545,16375,0.5944817571247051,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,15,Poranga,12065,0,0.0,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,15,Quiterianópolis,20213,0,0.0,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,15,Tamboril,24815,10066,0.4056417489421721,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,15,Urbana,174549,93174,0.5337985322173143,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,15,Rural,117820,16847,0.14298930572059074,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,30,Região,292369,184327,0.6304601377026976,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,30,Ararendá,11096,5338,0.48107426099495315,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,30,Crateús,76390,65588,0.858594056813719,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,30,Independência,24024,14029,0.5839577089577089,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,30,Ipaporanga,11575,0,0.0,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,30,Ipueiras,36798,28494,0.7743355617153106,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,30,Monsenhor Tabosa,17149,0,0.0,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,30,Nova Russas,30699,23453,0.7639662529724095,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,30,Novo Oriente,27545,26118,0.9481938645852241,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,30,Poranga,12065,0,0.0,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,30,Quiterianópolis,20213,2459,0.12165438084401128,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,30,Tamboril,24815,18848,0.7595406004432803,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,30,Urbana,174549,133292,0.7636365719654653,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,30,Rural,117820,51035,0.43316075369207263,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,45,Região,292369,255078,0.8724522777722672,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,45,Ararendá,11096,10161,0.9157354001441961,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,45,Crateús,76390,74146,0.9706244272810577,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,45,Independência,24024,17944,0.7469197469197469,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,45,Ipaporanga,11575,9132,0.7889416846652267,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,45,Ipueiras,36798,34443,0.9360019566280776,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,45,Monsenhor Tabosa,17149,10569,0.6163041576768324,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,45,Nova Russas,30699,30281,0.9863839213003681,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,45,Novo Oriente,27545,27170,0.9863859139589762,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,45,Poranga,12065,7146,0.5922917530045586,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,45,Quiterianópolis,20213,11849,0.5862068965517241,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,45,Tamboril,24815,22237,0.8961112230505742,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,45,Urbana,174549,170226,0.9752333155732774,1.0,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.0,45,Rural,117820,84852,0.7201833305041588,1.0,só bases dos 11 municípios
+todas as bases do recorte | vel x1.2,15,Região,292369,117743,0.402720534666808,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,15,Ararendá,11096,0,0.0,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,15,Crateús,76390,54483,0.7132216258672601,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,15,Independência,24024,11608,0.4831834831834832,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,15,Ipaporanga,11575,0,0.0,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,15,Ipueiras,36798,22764,0.6186205772052829,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,15,Monsenhor Tabosa,17149,0,0.0,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,15,Nova Russas,30699,0,0.0,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,15,Novo Oriente,27545,18367,0.6667997821746233,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,15,Poranga,12065,0,0.0,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,15,Quiterianópolis,20213,0,0.0,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,15,Tamboril,24815,10521,0.4239774330042313,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,15,Urbana,174549,95288,0.5459097445416473,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,15,Rural,117820,22455,0.19058733661517568,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,30,Região,292369,214522,0.7337371609165131,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,30,Ararendá,11096,9339,0.8416546503244412,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,30,Crateús,76390,70279,0.9200026181437361,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,30,Independência,24024,15326,0.6379453879453879,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,30,Ipaporanga,11575,5840,0.504535637149028,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,30,Ipueiras,36798,34748,0.9442904505679657,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,30,Monsenhor Tabosa,17149,1258,0.0733570470581375,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,30,Nova Russas,30699,26369,0.8589530603602723,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,30,Novo Oriente,27545,26998,0.9801415864948266,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,30,Poranga,12065,0,0.0,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,30,Quiterianópolis,20213,3450,0.1706822342057092,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,30,Tamboril,24815,20915,0.842836993753778,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,30,Urbana,174549,144891,0.8300878263410274,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,30,Rural,117820,69631,0.5909947377355288,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,45,Região,292369,274980,0.9405237901419097,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,45,Ararendá,11096,11012,0.9924297043979813,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,45,Crateús,76390,75965,0.9944364445608064,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,45,Independência,24024,21049,0.8761655011655012,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,45,Ipaporanga,11575,10309,0.8906263498920086,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,45,Ipueiras,36798,35896,0.9754877982499048,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,45,Monsenhor Tabosa,17149,14947,0.8715960114292378,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,45,Nova Russas,30699,30699,1.0,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,45,Novo Oriente,27545,27526,0.9993102196405881,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,45,Poranga,12065,8264,0.684956485702445,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,45,Quiterianópolis,20213,14876,0.7359620046504725,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,45,Tamboril,24815,24437,0.9847672778561354,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,45,Urbana,174549,172328,0.9872757792940664,1.2,todas as bases do recorte
+todas as bases do recorte | vel x1.2,45,Rural,117820,102652,0.8712612459684265,1.2,todas as bases do recorte
+só bases dos 11 municípios | vel x1.2,15,Região,292369,115835,0.3961945349883196,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,15,Ararendá,11096,0,0.0,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,15,Crateús,76390,54483,0.7132216258672601,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,15,Independência,24024,11608,0.4831834831834832,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,15,Ipaporanga,11575,0,0.0,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,15,Ipueiras,36798,20856,0.5667699331485406,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,15,Monsenhor Tabosa,17149,0,0.0,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,15,Nova Russas,30699,0,0.0,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,15,Novo Oriente,27545,18367,0.6667997821746233,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,15,Poranga,12065,0,0.0,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,15,Quiterianópolis,20213,0,0.0,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,15,Tamboril,24815,10521,0.4239774330042313,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,15,Urbana,174549,94520,0.541509833914832,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,15,Rural,117820,21315,0.18091156000679,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,30,Região,292369,209973,0.7181780558130308,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,30,Ararendá,11096,9339,0.8416546503244412,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,30,Crateús,76390,70279,0.9200026181437361,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,30,Independência,24024,15326,0.6379453879453879,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,30,Ipaporanga,11575,5840,0.504535637149028,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,30,Ipueiras,36798,31508,0.8562421870753846,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,30,Monsenhor Tabosa,17149,105,0.006122805994518631,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,30,Nova Russas,30699,26213,0.8538714616111274,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,30,Novo Oriente,27545,26998,0.9801415864948266,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,30,Poranga,12065,0,0.0,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,30,Quiterianópolis,20213,3450,0.1706822342057092,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,30,Tamboril,24815,20915,0.842836993753778,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,30,Urbana,174549,143174,0.8202510469839415,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,30,Rural,117820,66799,0.566958071634697,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,45,Região,292369,272128,0.9307689939767896,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,45,Ararendá,11096,11012,0.9924297043979813,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,45,Crateús,76390,75965,0.9944364445608064,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,45,Independência,24024,20608,0.8578088578088578,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,45,Ipaporanga,11575,10309,0.8906263498920086,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,45,Ipueiras,36798,35685,0.9697537909669004,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,45,Monsenhor Tabosa,17149,12747,0.7433086477345617,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,45,Nova Russas,30699,30699,1.0,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,45,Novo Oriente,27545,27526,0.9993102196405881,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,45,Poranga,12065,8264,0.684956485702445,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,45,Quiterianópolis,20213,14876,0.7359620046504725,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,45,Tamboril,24815,24437,0.9847672778561354,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,45,Urbana,174549,171532,0.9827154552589817,1.2,só bases dos 11 municípios
+só bases dos 11 municípios | vel x1.2,45,Rural,117820,100596,0.8538108979799695,1.2,só bases dos 11 municípios
